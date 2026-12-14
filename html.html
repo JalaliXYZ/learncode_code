@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Tutorial</title>
+  <link rel="stylesheet" href="css/html.css">
+</head>
+<body>
+
+  <header>
+    <h1>LearnCode</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="python.html">Python</a>
+      <a href="html.html" class="active" aria-current="page">HTML</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>HTML Tutorial</h1>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p>HTML is the language used to make web pages. It uses tags. Most tags have a start and an end:</p>
+      <pre><code><xmp><p>This is a paragraph.</p></xmp></code></pre>
+      <p>Save your code in a file that ends with .html and open it in a browser.</p>
+    </section>
+
+    <section>
+      <h2>2. Page Structure</h2>
+      <p>Every HTML page has the same basic parts. The head has the page title. The body has everything we see on the page.</p>
+      <pre><code><xmp><!DOCTYPE html>
+<html>
+<head>
+  <title>My Page</title>
+</head>
+<body>
+  <h1>Hello, World!</h1>
+</body>
+</html></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>3. Headings</h2>
+      <p>Headings are titles. There are six sizes, from h1 (biggest) to h6 (smallest).</p>
+      <pre><code><xmp><h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>4. Paragraphs</h2>
+      <p>The p tag is used for text. We can use strong for bold text and em for italic text. The br tag starts a new line.</p>
+      <pre><code><xmp><p>This is a <strong>bold</strong> word.</p>
+<p>This is an <em>italic</em> word.</p>
+<p>First line<br>Second line</p></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>5. Links</h2>
+      <p>The a tag makes a link. The href says where the link goes.</p>
+      <pre><code><xmp><a href="https://www.google.com">Go to Google</a>
+<a href="about.html">About page</a></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>6. Images</h2>
+      <p>The img tag shows a picture. The src is the picture file and alt is a short description of it.</p>
+      <pre><code><xmp><img src="photo.jpg" alt="My photo" width="300"></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>7. Lists</h2>
+      <p>The ul tag makes a list with dots. The ol tag makes a numbered list. Each item uses the li tag.</p>
+      <pre><code><xmp><ul>
+  <li>Apple</li>
+  <li>Banana</li>
+</ul>
+
+<ol>
+  <li>First</li>
+  <li>Second</li>
+</ol></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>8. Tables</h2>
+      <p>A table has rows (tr). Each row has cells (td). The th tag is used for the title cells.</p>
+      <pre><code><xmp><table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Sara</td>
+    <td>15</td>
+  </tr>
+</table></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>9. Forms</h2>
+      <p>A form lets the user type information. The input tag makes a box to type in, and the button sends the form.</p>
+      <pre><code><xmp><form>
+  <label>Name:</label>
+  <input type="text">
+
+  <label>Email:</label>
+  <input type="email">
+
+  <button>Send</button>
+</form></xmp></code></pre>
+    </section>
+
+    <section>
+      <h2>10. Div and Span</h2>
+      <p>The div tag groups a big part of the page. The span tag marks a small part of a text. We use them later with CSS to change how things look.</p>
+      <pre><code><xmp><div class="box">
+  <p>My name is <span class="name">Ali</span></p>
+</div></xmp></code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 LearnCode</p>
+  </footer>
+
+</body>
+</html>

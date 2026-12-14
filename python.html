@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Tutorial</title>
+  <link rel="stylesheet" href="css/python.css">
+</head>
+<body>
+
+  <header>
+    <h1>LearnCode</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="python.html" class="active" aria-current="page">Python</a>
+      <a href="html.html">HTML</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Python Tutorial</h1>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <p>Python is a programming language that is easy to read and easy to learn. A Python file ends with .py</p>
+      <p>This is the first program most people write. It shows a message on the screen:</p>
+      <pre><code>print("Hello, World!")</code></pre>
+    </section>
+
+    <section>
+      <h2>2. Variables</h2>
+      <p>A variable is a name that keeps a value. We use the = sign to give it a value.</p>
+      <pre><code>name = "Ali"
+age = 15
+
+print(name)
+print(age)</code></pre>
+    </section>
+
+    <section>
+      <h2>3. Data Types</h2>
+      <p>Every value has a type. The most common types are int (whole numbers), float (decimal numbers), str (text) and bool (True or False).</p>
+      <pre><code>x = 10          # int
+y = 2.5         # float
+z = "hello"     # str
+ok = True       # bool
+
+print(type(x))</code></pre>
+    </section>
+
+    <section>
+      <h2>4. Operators</h2>
+      <p>Operators are used to do math and to compare values.</p>
+      <pre><code>a = 10
+b = 3
+
+print(a + b)    # 13
+print(a - b)    # 7
+print(a * b)    # 30
+print(a / b)    # 3.333...
+print(a % b)    # 1 (the remainder)
+
+print(a > b)    # True
+print(a == b)   # False</code></pre>
+    </section>
+
+    <section>
+      <h2>5. Strings</h2>
+      <p>A string is text. It is written inside quotes. Python has many tools to work with strings.</p>
+      <pre><code>text = "Hello Python"
+
+print(len(text))      # 12
+print(text.upper())   # HELLO PYTHON
+print(text.lower())   # hello python
+print(text[0])        # H
+
+name = "Sara"
+print(f"My name is {name}")</code></pre>
+    </section>
+
+    <section>
+      <h2>6. Lists</h2>
+      <p>A list keeps many values in one variable. The first item has the number 0.</p>
+      <pre><code>fruits = ["apple", "banana", "cherry"]
+
+print(fruits[0])           # apple
+fruits.append("orange")    # add an item
+fruits.remove("banana")    # remove an item
+print(len(fruits))         # 3</code></pre>
+    </section>
+
+    <section>
+      <h2>7. Dictionaries</h2>
+      <p>A dictionary keeps data as key and value pairs. We use the key to find the value.</p>
+      <pre><code>student = {
+    "name": "Reza",
+    "age": 16
+}
+
+print(student["name"])    # Reza
+student["age"] = 17       # change a value
+student["city"] = "Tehran"  # add a new one</code></pre>
+    </section>
+
+    <section>
+      <h2>8. If / Else</h2>
+      <p>We use if to make a decision. The code under it must have a space at the start (indentation).</p>
+      <pre><code>score = 75
+
+if score >= 90:
+    print("Excellent")
+elif score >= 50:
+    print("Passed")
+else:
+    print("Failed")</code></pre>
+    </section>
+
+    <section>
+      <h2>9. Loops</h2>
+      <p>A loop repeats code. A for loop runs a fixed number of times. A while loop runs while a condition is true.</p>
+      <pre><code>for i in range(5):
+    print(i)
+
+count = 1
+while count <= 3:
+    print(count)
+    count = count + 1</code></pre>
+    </section>
+
+    <section>
+      <h2>10. Functions</h2>
+      <p>A function is a block of code with a name. We write it once and use it many times.</p>
+      <pre><code>def add(a, b):
+    return a + b
+
+result = add(3, 4)
+print(result)    # 7</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 LearnCode</p>
+  </footer>
+
+</body>
+</html>
